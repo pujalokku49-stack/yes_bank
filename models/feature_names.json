@@ -1,0 +1,17 @@
+[
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Price_Range",
+    "Monthly_Return",
+    "MA_3",
+    "MA_6",
+    "Volatility_3M",
+    "Year",
+    "Month",
+    "Close_Lag_1",
+    "Close_Lag_2",
+    "Close_Lag_3",
+    "Return_Lag_1"
+]
